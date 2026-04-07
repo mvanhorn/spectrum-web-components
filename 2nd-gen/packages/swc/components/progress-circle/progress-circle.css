@@ -104,6 +104,12 @@ slot {
   display: none;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .swc-ProgressCircle--indeterminate .swc-ProgressCircle-fill {
+    animation: none;
+  }
+}
+
 @media (forced-colors: active) {
   .swc-ProgressCircle {
     --swc-progress-circle-fill-border-color: Highlight;
