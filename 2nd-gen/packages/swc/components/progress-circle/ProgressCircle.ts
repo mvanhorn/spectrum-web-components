@@ -83,8 +83,6 @@ export class ProgressCircle extends ProgressCircleBase {
           [`swc-ProgressCircle--indeterminate`]: this.indeterminate,
           [`swc-ProgressCircle--static${capitalize(this.staticColor)}`]:
             typeof this.staticColor !== 'undefined',
-          [`swc-ProgressCircle--size${this.size?.toUpperCase()}`]:
-            typeof this.size !== 'undefined',
         })}
       >
         <slot @slotchange=${this.handleSlotchange}></slot>
